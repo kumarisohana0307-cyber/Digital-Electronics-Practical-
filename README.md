@@ -21,8 +21,8 @@ This repository contains all the practical from 1st till 11th performed till now
 
 | Field | Details |
 | :--- | :--- |
-| **👤 Name** | **Pushpraj Mithilesh Singh** |
-| **🆔 Roll No.** | **46** |
+| **👤 Name** | **Sohana Kumari** |
+| **🆔 Roll No.** | **70** |
 | **🏫 Institution** | School of Artificial Intelligence, MIT-ADT University (Rajbaug, Loni-Kalbhor, Pune) |
 | **📚 Course** | FY B.Tech — Artificial Intelligence & Machine Learning |
 
